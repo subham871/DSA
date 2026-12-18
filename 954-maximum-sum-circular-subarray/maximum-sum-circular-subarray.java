@@ -1,14 +1,14 @@
 class Solution {
     public int maxSubarraySumCircular(int[] nums) {
-        int totalSum=0;
-        int currentMax=0;
-        int currentMin=0;
+        int totalSum=nums[0];
+        int currentMax=nums[0];
+        int currentMin=nums[0];
         int maxSum=nums[0];
         int minSum=nums[0];
         int s=nums.length;
         
 
-        for(int i=0;i<s;i++)
+        for(int i=1;i<s;i++)
         {
             totalSum+=nums[i];
             
